@@ -1,0 +1,2 @@
+/Users/luizcarlos/cursos/ProjetoClaudeCode/CLAUDE.md
+/Users/luizcarlos/cursos/ProjetoClaudeCode/requirements.txt

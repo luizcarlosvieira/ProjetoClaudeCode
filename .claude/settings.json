@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /Users/luizcarlos/cursos/ProjetoClaudeCode && git diff --quiet && git diff --cached --quiet || (git add -A && git commit -m \"Auto-sync via Claude Code\" && git push) 2>/dev/null || true",
+            "statusMessage": "Sincronizando com GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}

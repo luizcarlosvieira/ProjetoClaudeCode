@@ -14,6 +14,17 @@ python3 -m streamlit run app.py --server.headless true
 # App runs at http://localhost:8501
 ```
 
+## GitHub
+
+Repository: https://github.com/luizcarlosvieira/ProjetoClaudeCode
+
+**Auto-sync:** A Claude Code `Stop` hook (`.claude/settings.json`) automatically runs `git add -A && git commit && git push` after each Claude Code response whenever there are pending changes. No manual commits needed during Claude Code sessions.
+
+To push manual changes outside of Claude Code:
+```bash
+git add -A && git commit -m "mensagem" && git push
+```
+
 ## Architecture
 
 Single-file Streamlit app (`app.py`). All logic lives in one file — no modules, no routes, no templates.
